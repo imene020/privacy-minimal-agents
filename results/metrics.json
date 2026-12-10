@@ -1,0 +1,131 @@
+{
+  "population": 5000,
+  "single_requests": {
+    "minimal_attest": {
+      "accuracy": 1.0,
+      "mean_cost": 2.4957,
+      "mean_optimal": 2.2703,
+      "mean_avoidable": 0.2253,
+      "exact_rate": 0.0,
+      "disability_exact_rate": 0.0,
+      "cost_vs_naive": 0.1712
+    },
+    "naive_exact": {
+      "accuracy": 1.0,
+      "mean_cost": 14.5813,
+      "mean_optimal": 2.2703,
+      "mean_avoidable": 12.311,
+      "exact_rate": 1.0,
+      "disability_exact_rate": 0.1737,
+      "cost_vs_naive": 1.0
+    },
+    "range_then_exact": {
+      "accuracy": 1.0,
+      "mean_cost": 11.3507,
+      "mean_optimal": 2.2703,
+      "mean_avoidable": 9.0803,
+      "exact_rate": 0.596,
+      "disability_exact_rate": 0.1737,
+      "cost_vs_naive": 0.7784
+    }
+  },
+  "cost_by_task": {
+    "family_card": {
+      "minimal_attest": 2.99,
+      "naive_exact": 20.0,
+      "range_then_exact": 15.2
+    },
+    "housing_aid": {
+      "minimal_attest": 3.2,
+      "naive_exact": 16.0,
+      "range_then_exact": 13.11
+    },
+    "priority_boarding": {
+      "minimal_attest": 3.53,
+      "naive_exact": 20.0,
+      "range_then_exact": 18.58
+    },
+    "regional_grant": {
+      "minimal_attest": 1.37,
+      "naive_exact": 16.0,
+      "range_then_exact": 10.0
+    },
+    "rent_affordability": {
+      "minimal_attest": 3.0,
+      "naive_exact": 12.0,
+      "range_then_exact": 9.12
+    },
+    "youth_discount": {
+      "minimal_attest": 1.0,
+      "naive_exact": 4.0,
+      "range_then_exact": 2.47
+    }
+  },
+  "accumulation": {
+    "minimal_attest": {
+      "median_interval_share": 0.247,
+      "narrowed_below_10pct": 0.1133,
+      "mean_session_cost": 7.825,
+      "consents_per_user": 0.0,
+      "guard_recall_on_narrowed": NaN
+    },
+    "minimal_guarded": {
+      "median_interval_share": 0.247,
+      "narrowed_below_10pct": 0.1133,
+      "mean_session_cost": 7.825,
+      "consents_per_user": 0.455,
+      "guard_recall_on_narrowed": 1.0
+    },
+    "naive_exact": {
+      "median_interval_share": 0.0004,
+      "narrowed_below_10pct": 1.0,
+      "mean_session_cost": 72.0,
+      "consents_per_user": 0.0,
+      "guard_recall_on_narrowed": NaN
+    },
+    "range_then_exact": {
+      "median_interval_share": 0.0006,
+      "narrowed_below_10pct": 0.8733,
+      "mean_session_cost": 17.41,
+      "consents_per_user": 0.0,
+      "guard_recall_on_narrowed": NaN
+    }
+  },
+  "predictive_tradeoff": [
+    {
+      "tau": 0.0,
+      "decision_agreement": 1.0,
+      "exact_income_rate": 0.278
+    },
+    {
+      "tau": 0.05,
+      "decision_agreement": 0.9993333333333333,
+      "exact_income_rate": 0.25933333333333336
+    },
+    {
+      "tau": 0.1,
+      "decision_agreement": 0.998,
+      "exact_income_rate": 0.226
+    },
+    {
+      "tau": 0.2,
+      "decision_agreement": 0.9886666666666667,
+      "exact_income_rate": 0.164
+    },
+    {
+      "tau": 0.3,
+      "decision_agreement": 0.9793333333333333,
+      "exact_income_rate": 0.118
+    },
+    {
+      "tau": 0.5,
+      "decision_agreement": 0.9446666666666667,
+      "exact_income_rate": 0.023333333333333334
+    },
+    {
+      "tau": 1.01,
+      "decision_agreement": 0.932,
+      "exact_income_rate": 0.0
+    }
+  ]
+}
