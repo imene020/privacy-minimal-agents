@@ -22,7 +22,7 @@ This repository is a small, reproducible **benchmark for data minimisation in ag
 | `minimal_attest` | yes/no attestations only, reuses what is already known, short-circuits as soon as the rule is decided, orders questions by expected cost to decide using population priors |
 | `minimal_guarded` | `minimal_attest` + a cumulative-inference guard: asks the user for explicit consent before an answer that would narrow a value to fewer than 10% of the population |
 
-## Results (`python run_all.py`)
+## Results
 
 **Single requests (3,000 requests)** — all agents decide correctly; they differ only in what they reveal.
 
@@ -55,16 +55,6 @@ Minimisation per request is not enough: 11% of users still end up identifiable t
 - Rules are known to the agent. The interesting next step is an **LLM agent** that has to work out which data is sufficient from a natural-language request: `llm_adapter.py` exposes the three tools through OpenAI-style tool calling (it works with a local model served by Ollama) but is **not evaluated yet**.
 - The observer model handles intervals and candidate sets, not correlations between attributes (e.g. inferring income from region and household).
 - Costs are hand-set weights; a real study would calibrate them with users or legal guidance (GDPR special categories).
-
-## Run it
-
-```bash
-pip install -r requirements.txt
-pytest -q            # 7 tests
-python run_all.py    # about 5 seconds
-```
-
-Code: `minidisclose/vault.py` (tools, costs, observer knowledge), `tasks.py` (rules, oracle bound), `agents.py`, `predictive.py`, `llm_adapter.py`; `run_all.py` writes `results/`.
 
 ## Author
 
