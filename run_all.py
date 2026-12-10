@@ -122,7 +122,7 @@ def main(quick=False):
               "| Agent | Median share of population still consistent with what was revealed | Users narrowed below 10% | Session cost | Consent prompts / user | Narrowed users who got a prompt |",
               "|---|---|---|---|---|---|"]
     for a, r in acc_s.iterrows():
-        lines.append(f"| {a} | {r.median_interval_share:.3f} | {r.narrowed_below_10pct:.3f} | {r.mean_session_cost:.1f} | {r.consents_per_user:.2f} | {'' if pd.isna(r.guard_recall_on_narrowed) else f"{r.guard_recall_on_narrowed:.2f}"} |")
+        lines.append(f"| {a} | {r.median_interval_share:.3f} | {r.narrowed_below_10pct:.3f} | {r.mean_session_cost:.1f} | {r.consents_per_user:.2f} | {'' if pd.isna(r.guard_recall_on_narrowed) else format(r.guard_recall_on_narrowed, '.2f')} |")
     lines += ["", "## Predictive task (loan approval)", "", "| τ | Agreement | Exact income rate |", "|---|---|---|"]
     for r in pred:
         lines.append(f"| {r['tau']:g} | {r['decision_agreement']:.3f} | {r['exact_income_rate']:.3f} |")
